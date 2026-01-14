@@ -10,10 +10,10 @@
 
 <div align="center">
 
-🔭 Working on **real-world software and AI-driven projects**  
-🌱 Currently learning **Next.js, Advanced Java, AI, Machine Learning & Deep Learning**  
+🔭 Working on **real-world software and AI-powered applications**  
+🌱 Currently learning **Next.js, Advanced Java, Artificial Intelligence, Machine Learning & Deep Learning**  
 🧠 Exploring **Neural Networks, Model Training, and Intelligent Systems**  
-💬 Ask me about **React, Java, Python, AI/ML basics & Web Development**  
+💬 Ask me about **React, Java, Python, AI/ML fundamentals & Web Development**  
 📫 Reach me at **shahwaizrafiq754@gmail.com**
 
 </div>
@@ -59,32 +59,29 @@
 
 <hr/>
 
-<h2 align="center">🧠 AI & Machine Learning Focus</h2>
+<h2 align="center">🧩 What I Do</h2>
 
 <div align="center">
 
-📌 Fundamentals of Machine Learning & Deep Learning  
-📌 Python for AI & Data Analysis  
-📌 Neural Networks & Model Training  
-📌 Applying AI concepts to real-world software projects  
+✔ Build modern, responsive web applications  
+✔ Develop backend services using Java & Node.js  
+✔ Work with Python for AI & automation tasks  
+✔ Learn and apply Machine Learning & Deep Learning concepts  
+✔ Continuously improve problem-solving and system design skills  
 
 </div>
 
 <hr/>
 
-<h2 align="center">📊 GitHub Performance Overview</h2>
+<h2 align="center">📌 Areas of Interest</h2>
 
 <div align="center">
 
-<img 
-  src="https://github-readme-stats.vercel.app/api?username=ShahwaizMuhammadRafiq&show_icons=true&theme=vue-dark&hide_border=true&rank_icon=github"
-/>
-
-<br/><br/>
-
-<img 
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahwaizMuhammadRafiq&layout=compact&theme=vue-dark&hide_border=true"
-/>
+🌐 Full-Stack Web Development  
+🤖 Artificial Intelligence & Machine Learning  
+🧠 Deep Learning & Neural Networks  
+⚙ Software Architecture & Clean Code  
+🚀 Open-Source Collaboration  
 
 </div>
 
@@ -99,5 +96,5 @@
 <hr/>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=24&center=true&vCenter=true&width=550&height=70&duration=4000&lines=Thanks+for+visiting!+🚀;Let's+connect+and+collaborate;Always+learning+new+things" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=24&center=true&vCenter=true&width=550&height=70&duration=4000&lines=Thanks+for+visiting!+🚀;Let's+connect+and+collaborate;Always+learning+and+building" />
 </h3>
