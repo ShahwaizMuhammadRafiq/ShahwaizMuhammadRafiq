@@ -1,18 +1,19 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=34&center=true&vCenter=true&width=520&height=70&duration=4000&lines=Hello+👋;I'm+Shahwaiz+Muhammad+Rafiq;Software+Engineering+Student" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=34&center=true&vCenter=true&width=550&height=70&duration=4000&lines=Hello+👋;I'm+Shahwaiz+Muhammad+Rafiq;Software+Engineering+Student;AI+%7C+Web+Developer" />
 </h1>
 
 <h3 align="center">
-  Passionate Software Engineering Student | Web Developer | Tech Enthusiast 🇵🇰
+  Passionate Software Engineering Student | Web Developer | AI & ML Enthusiast 🇵🇰
 </h3>
 
 <br/>
 
 <div align="center">
 
-🔭 Currently working on **real-world and academic software projects**  
-🌱 Learning **Next.js, Advanced Java, and Modern Backend Architectures**  
-💬 Ask me about **React, Java, Python, and Web Development**  
+🔭 Working on **real-world software and AI-driven projects**  
+🌱 Currently learning **Next.js, Advanced Java, AI, Machine Learning & Deep Learning**  
+🧠 Exploring **Neural Networks, Model Training, and Intelligent Systems**  
+💬 Ask me about **React, Java, Python, AI/ML basics & Web Development**  
 📫 Reach me at **shahwaizrafiq754@gmail.com**
 
 </div>
@@ -48,11 +49,48 @@
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=node.js&logoColor=white)
 
+<br/>
+
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-000000?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+
 </div>
 
 <hr/>
 
-<h2 align="center">📈 GitHub Contributions</h2>
+<h2 align="center">🧠 AI & Machine Learning Focus</h2>
+
+<div align="center">
+
+📌 Fundamentals of Machine Learning & Deep Learning  
+📌 Python for AI & Data Analysis  
+📌 Neural Networks & Model Training  
+📌 Applying AI concepts to real-world software projects  
+
+</div>
+
+<hr/>
+
+<h2 align="center">📊 GitHub Performance Overview</h2>
+
+<div align="center">
+
+<img 
+  src="https://github-readme-stats.vercel.app/api?username=ShahwaizMuhammadRafiq&show_icons=true&theme=vue-dark&hide_border=true&rank_icon=github"
+/>
+
+<br/><br/>
+
+<img 
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahwaizMuhammadRafiq&layout=compact&theme=vue-dark&hide_border=true"
+/>
+
+</div>
+
+<hr/>
+
+<h2 align="center">🐍 GitHub Contribution Activity</h2>
 
 <div align="center">
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg" />
@@ -60,16 +98,6 @@
 
 <hr/>
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShahwaizMuhammadRafiq&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShahwaizMuhammadRafiq&theme=vue-dark&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahwaizMuhammadRafiq&theme=vue-dark&hide_border=true&layout=compact" />
-</div>
-
-<hr/>
-
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=24&center=true&vCenter=true&width=520&height=70&duration=4000&lines=Thanks+for+visiting!+🚀;Let's+connect+on+LinkedIn;Open+to+collaborations+and+learning" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=24&center=true&vCenter=true&width=550&height=70&duration=4000&lines=Thanks+for+visiting!+🚀;Let's+connect+and+collaborate;Always+learning+new+things" />
 </h3>
