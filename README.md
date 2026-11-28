@@ -6,6 +6,10 @@
   Passionate Software Engineering Student | Web Developer | AI & ML Enthusiast 🇵🇰
 </h3>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ShahwaizMuhammadRafiq&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
+
 <br/>
 
 <div align="center">
@@ -87,7 +91,11 @@
 <h2 align="center">🐍 GitHub Contribution Activity</h2>
 
 <div align="center">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShahwaizMuhammadRafiq/ShahwaizMuhammadRafiq/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShahwaizMuhammadRafiq/ShahwaizMuhammadRafiq/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ShahwaizMuhammadRafiq/ShahwaizMuhammadRafiq/output/github-snake.svg" />
+  </picture>
 </div>
 
 <hr/>
