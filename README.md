@@ -10,6 +10,12 @@
   <img src="https://komarev.com/ghpvc/?username=ShahwaizMuhammadRafiq&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
+<p align="center">
+  <a href="https://shahwaizmrafiq.me" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-shahwaizmrafiq.me-0e75b6?style=for-the-badge" alt="Portfolio" />
+  </a>
+</p>
+
 <br/>
 
 <div align="center">
@@ -18,6 +24,7 @@
 🌱 Currently learning **Next.js, Advanced Java, Artificial Intelligence, Machine Learning & Deep Learning**  
 🧠 Exploring **Neural Networks, Model Training, and Intelligent Systems**  
 💬 Ask me about **React, Java, Python, AI/ML fundamentals & Web Development**  
+🌐 Portfolio: **[shahwaizmrafiq.me](https://shahwaizmrafiq.me)**  
 📫 Reach me at **shahwaizrafiq754@gmail.com**
 
 </div>
@@ -27,6 +34,9 @@
 <h2 align="center">🤝 Connect With Me</h2>
 
 <div align="center"> 
+  <a href="https://shahwaizmrafiq.me" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
   <a href="mailto:shahwaizrafiq754@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
   </a>
